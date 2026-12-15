@@ -1,0 +1,4 @@
+# Job profitability preview
+A Profit screen separates quoted revenue, recorded actual job costs, job profit, weighted margin and manual payment status. Only completed/invoiced/paid non-sample jobs count. Every cost category requires explicit input (zero is allowed); unknown costs never count as zero. Negative profit remains visible. Actual costs do not modify the existing quote or invoice. Existing browser data uses the same key.
+Job costs: labor including owner labor, materials, travel/fuel, equipment/rentals, other overhead/fees. Avoid double-counting. These are pre-tax job-level results, not a full business P&L. Manual Paid status is not processor verification. Device-local only; no cloud sync, accounting or real billing. No production deployment or Android package.
+Test: node --test tests/*.test.mjs tests/*.test.cjs. Browser UI testing still required.
